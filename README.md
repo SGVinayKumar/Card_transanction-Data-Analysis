@@ -104,8 +104,4 @@ Create a dynamic, interactive Power BI dashboard for financial insights.
 
 It reflects an end-to-end data analytics workflow — from data creation → cleaning → analysis → visualization.
 
-📂 Project Structure
-├── Card_Transactions.pbix   # Power BI Dashboard
-├── README.md                # Project Documentation
-├── /images                  # Screenshots Folder
-└── /sql_scripts             # SQL Scripts for Data Creation & Cleaning# Card_transanction-Data-Analysis
+
